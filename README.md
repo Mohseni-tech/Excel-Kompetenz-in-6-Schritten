@@ -31,7 +31,7 @@ Die erste Tabelle ist eine **Bereichstabelle**, in der alle Daten der Mitarbeite
 | 🟡 Teilzeitkräfte | Pastellgelb |
 | 🟢 Vollzeitkräfte | Pastellgrün |
 
-![Bereichstabelle](01-Bereich%20Tabelle.png)
+![Bereichstabelle](/Images/01-Bereich%20Tabelle.png)
 
 *Abbildung 1: Bereichstabelle mit farblicher Hervorhebung der Anstellungsarten*
 
@@ -51,7 +51,7 @@ Die erste Tabelle ist eine **Bereichstabelle**, in der alle Daten der Mitarbeite
 
 Diese Regel markiert alle Zeilen, in denen in Spalte **G** der Wert **„Teilzeit“** steht.
 
-![Bedingte Formatierung – Regel 1](02-Bedingte-Formatierung.png)
+![Bedingte Formatierung – Regel 1](/Images/02-Bedingte-Formatierung.png)
 
 *Abbildung 2: Regel für die bedingte Formatierung für Teilzeitkräfte*
 
@@ -63,7 +63,7 @@ Geben Sie hier die Formel mit dem gewünschten Suchbegriff ein und legen Sie ans
 
 Wählen Sie danach den Bereich aus, auf den die bedingte Formatierung angewendet werden soll. In meinem Beispiel beginnt die Tabelle in **Zelle B10** und endet in **Zelle I29**. Daher habe ich den Bereich **=$B$10:$I$29** ausgewählt.
 
-![Bedingte Formatierung – Regel 2](03-Bedingte-Formatierung%20II.png)
+![Bedingte Formatierung – Regel 2](/Images/03-Bedingte-Formatierung%20II.png)
 
 *Abbildung 3: Bereichsauswahl für die bedingte Formatierung*
 
@@ -77,7 +77,7 @@ In diesem Beispiel habe ich die Mitarbeitenden nach ihrer **Anstellungsart** sor
 
 Sie können jede Spalte nach Ihren Anforderungen sortieren oder filtern – unabhängig davon, ob Sie nach einer bestimmten Kategorie suchen oder nur einzelne Datensätze anzeigen möchten. Die Einstellungen lassen sich jederzeit individuell anpassen.
 
-![Dynamische Tabelle](-Dynamische%20Tabelle.png)
+![Dynamische Tabelle](//Images/04-Dynamische%20Tabelle.png)
 
 *Abbildung 4: Dynamische Tabelle mit Sortierung nach Anstellungsart*
 
@@ -89,11 +89,11 @@ Die **PivotTable** ist besonders hilfreich, wenn Daten flexibel analysiert und a
 
 In den folgenden Abbildungen sehen Sie zunächst, wie ich aus der **dynamischen Tabelle** eine **PivotTable** erstellt habe. Darunter finden Sie die Einstellungen der PivotTable, mit denen sich die Anordnung und Auswertung der Daten individuell anpassen lässt.
 
-![PivotTable](05-Pivot%20Tabelle.png)
+![PivotTable](/Images/05-Pivot%20Tabelle.png)
 
 *Abbildung 5: PivotTable – Übersicht der Daten*
 
-![PivotTable Einstellungen](06-Pivot%20Tabelle%20Einstellung.png)
+![PivotTable Einstellungen](/Images/06-Pivot%20Tabelle%20Einstellung.png)
 
 *Abbildung 6: Einstellungen der PivotTable (Felder, Werte, Filter)*
 
@@ -107,7 +107,7 @@ Zusätzlich bietet das Diagramm verschiedene Einstellungsmöglichkeiten, mit den
 
 In diesem Beispiel habe ich das Diagramm so konfiguriert, dass die **Freelancer** in jeder Abteilung an erster Stelle angezeigt werden. Außerdem sind die Umsätze **absteigend** sortiert, sodass die höchsten Umsätze innerhalb jeder Abteilung zuerst dargestellt werden. Dadurch lassen sich die leistungsstärksten Freelancer auf einen Blick erkennen.
 
-![PivotChart](07-Diagram.png)
+![PivotChart](/Images/07-Diagram.png)
 
 *Abbildung 7: PivotChart mit sortierten Umsätzen pro Abteilung*
 
@@ -121,11 +121,11 @@ Möchten Sie beispielsweise die Entwicklung in den verschiedenen **Bundesländer
 
 In den folgenden Abbildungen sehen Sie zunächst die Funktionsweise eines Datenschnitts. Darunter werden die Einstellungen gezeigt, mit denen der Datenschnitt erstellt und angepasst wird.
 
-![Datenschnitt](08-Datenabschnitt.png)
+![Datenschnitt](/Images/08-Datenabschnitt.png)
 
 *Abbildung 8: Datenschnitt – interaktives Filtern der Daten*
 
-![Datenschnitt Einstellungen](09-Datenschnitt_einstellung.png)
+![Datenschnitt Einstellungen](/Images/09-Datenschnitt_einstellung.png)
 
 *Abbildung 9: Einstellungen des Datenschnitts*
 
@@ -137,7 +137,7 @@ Die Aufgabenstellung ist **freiwillig** und soll dazu anregen, eigene Lösungsan
 
 Wenn Sie möchten, können Sie die Aufgabe zunächst selbst bearbeiten und Ihre Lösung anschließend mit der bereitgestellten Musterlösung im nächsten Arbeitsblatt vergleichen.
 
-![Aufgabenstellung](10-Aufgabenstellung.png)
+![Aufgabenstellung](/Images/10-Aufgabenstellung.png)
 
 *Abbildung 10: Aufgabenstellung für den Schichtplan*
 
@@ -147,7 +147,7 @@ Wenn Sie möchten, können Sie die Aufgabe zunächst selbst bearbeiten und Ihre 
 
 Im **Schichtplan** sehen Sie von links nach rechts zunächst das **Datum**, den **Wochentag** sowie eine **Kommentarspalte**. Im mittleren Bereich sind die Mitarbeitenden nummeriert. Die Nummerierung vereinfacht die Planung und Berechnung der Schichten. Am rechten Rand des Arbeitsblatts befinden sich die **Standorte**, die von **1 bis 3** nummeriert sind.
 
-![Schichtplan](-Schichtplan.png)
+![Schichtplan](/Images/11-Schichtplan.png)
 
 *Abbildung 11: Schichtplan mit automatisierter Personalzählung*
 
